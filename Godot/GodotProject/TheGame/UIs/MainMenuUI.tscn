@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://uaumfbhqerg7"]
+
+[ext_resource type="Script" uid="uid://b6qbgo5yi1p6s" path="res://TheGame/GameScripts/GameProto/UIGe/MainMenu.cs" id="1_30doq"]
+[ext_resource type="Texture2D" uid="uid://duatuymg5nnya" path="res://TheGame/Sprites/UI/ui_menu_background_color_2.png" id="1_fmjh7"]
+[ext_resource type="Texture2D" uid="uid://d377qt3moy1jd" path="res://TheGame/Sprites/UI/ui_menu_background_pattern.png" id="2_8qu0y"]
+[ext_resource type="Script" uid="uid://d0nyqjnt1rbkv" path="res://Framework/GodotGameFrameworkCore/Localization/LabelTr.cs" id="4_b2g2r"]
+[ext_resource type="Script" uid="uid://dxbp38ay3yfc3" path="res://Framework/GodotGameFrameworkCore/Localization/ButtonTr.cs" id="5_b2g2r"]
+
+[node name="MainMenu" type="Control" unique_id=766345970 node_paths=PackedStringArray("m_StartGame", "m_Setting", "m_Quit")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_30doq")
+m_StartGame = NodePath("VBoxContainer/VBoxContainer/m_StartGame")
+m_Setting = NodePath("VBoxContainer/VBoxContainer/m_Setting")
+m_Quit = NodePath("VBoxContainer/VBoxContainer/m_Quit")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1140926524]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fmjh7")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=2029396541]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_8qu0y")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1589635715]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -55.5
+offset_right = 160.0
+offset_bottom = 55.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 100
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=847702766]
+layout_mode = 2
+theme_override_font_sizes/font_size = 80
+text = "游戏名称"
+script = ExtResource("4_b2g2r")
+StringKey = "GameName"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer" unique_id=649946943]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="m_StartGame" type="Button" parent="VBoxContainer/VBoxContainer" unique_id=1568061194]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "开始游戏"
+script = ExtResource("5_b2g2r")
+StringKey = "StartGame"
+
+[node name="m_Setting" type="Button" parent="VBoxContainer/VBoxContainer" unique_id=1799402808]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "设置
+"
+script = ExtResource("5_b2g2r")
+StringKey = "Setting"
+
+[node name="m_Quit" type="Button" parent="VBoxContainer/VBoxContainer" unique_id=417612218]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "退出"
+script = ExtResource("5_b2g2r")
+StringKey = "Quit"

@@ -1,0 +1,207 @@
+[gd_scene format=3 uid="uid://1prui4yiexlm"]
+
+[ext_resource type="Texture2D" uid="uid://duatuymg5nnya" path="res://TheGame/Sprites/UI/ui_menu_background_color_2.png" id="1_4f5u6"]
+[ext_resource type="Script" uid="uid://bpiteycb6us2m" path="res://TheGame/GameScripts/GameProto/UIGe/SettingUI.cs" id="1_5nos7"]
+[ext_resource type="Texture2D" uid="uid://uhrnl3kgu5y0" path="res://TheGame/Sprites/UI/ui_menu_background_pattern_triangle.png" id="2_k1xhx"]
+[ext_resource type="Texture2D" uid="uid://cgjrwysmpr5ha" path="res://TheGame/Sprites/UI/ui_button_background.png" id="3_5nos7"]
+[ext_resource type="Texture2D" uid="uid://s1ky0df67rxb" path="res://TheGame/Sprites/UI/ui_progress_small.png" id="5_4f5u6"]
+[ext_resource type="Script" uid="uid://dxbp38ay3yfc3" path="res://Framework/GodotGameFrameworkCore/Localization/ButtonTr.cs" id="5_5e85c"]
+[ext_resource type="Script" uid="uid://d0nyqjnt1rbkv" path="res://Framework/GodotGameFrameworkCore/Localization/LabelTr.cs" id="5_7vl37"]
+[ext_resource type="Texture2D" uid="uid://cqv6avnb2tx1e" path="res://TheGame/Sprites/UI/ui_progress_small_fill.png" id="5_fqv8r"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3owqy"]
+texture = ExtResource("3_5nos7")
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_empty"]
+size = Vector2(0, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5nos7"]
+texture = ExtResource("5_4f5u6")
+texture_margin_left = 20.0
+texture_margin_top = 12.0
+texture_margin_right = 20.0
+texture_margin_bottom = 12.0
+expand_margin_top = 16.0
+expand_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fqv8r"]
+texture = ExtResource("5_fqv8r")
+texture_margin_left = 20.0
+texture_margin_top = 12.0
+texture_margin_right = 20.0
+texture_margin_bottom = 12.0
+expand_margin_top = 16.0
+expand_margin_bottom = 16.0
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_k1xhx"]
+size = Vector2(0, 0)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_5nos7"]
+size = Vector2(0, 0)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8upip"]
+texture = ExtResource("5_4f5u6")
+texture_margin_left = 20.0
+texture_margin_top = 12.0
+texture_margin_right = 20.0
+texture_margin_bottom = 12.0
+expand_margin_top = 16.0
+expand_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_drsw1"]
+texture = ExtResource("5_fqv8r")
+texture_margin_left = 20.0
+texture_margin_top = 12.0
+texture_margin_right = 20.0
+texture_margin_bottom = 12.0
+expand_margin_top = 16.0
+expand_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dpga7"]
+texture = ExtResource("5_fqv8r")
+texture_margin_left = 20.0
+texture_margin_top = 12.0
+texture_margin_right = 20.0
+texture_margin_bottom = 12.0
+expand_margin_top = 16.0
+expand_margin_bottom = 16.0
+
+[node name="SettingUI" type="Control" unique_id=1561065428 node_paths=PackedStringArray("m_CloseButton", "m_MusicHSlider", "m_SoundEffectsHSlider", "m_LanagueOptionButton")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 116.0
+offset_top = 44.0
+offset_right = -52.888916
+offset_bottom = -51.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_5nos7")
+m_CloseButton = NodePath("m_CloseButton")
+m_MusicHSlider = NodePath("MarginContainer/VBoxContainer/HBoxContainer/m_MusicHSlider")
+m_SoundEffectsHSlider = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/m_SoundEffectsHSlider")
+m_LanagueOptionButton = NodePath("MarginContainer/VBoxContainer/HBoxContainer3/m_LanagueOptionButton")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1517505410]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_4f5u6")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1611911433]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -279.6771
+offset_top = -279.6771
+offset_right = 279.6771
+offset_bottom = 279.6771
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_k1xhx")
+expand_mode = 1
+
+[node name="m_CloseButton" type="Button" parent="." unique_id=1484700574]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -89.888916
+offset_bottom = 93.74639
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 36
+theme_override_styles/normal = SubResource("StyleBoxTexture_3owqy")
+text = "关闭"
+script = ExtResource("5_5e85c")
+StringKey = "CloseBut"
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=235566827]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -452.55554
+offset_top = -172.0
+offset_right = 445.44446
+offset_bottom = 150.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 112
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1012026612]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1713644044]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1176306593]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "音乐"
+script = ExtResource("5_7vl37")
+StringKey = "Music"
+
+[node name="m_MusicHSlider" type="HSlider" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=757249268]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = SubResource("PlaceholderTexture2D_empty")
+theme_override_icons/grabber_highlight = SubResource("PlaceholderTexture2D_empty")
+theme_override_styles/slider = SubResource("StyleBoxTexture_5nos7")
+theme_override_styles/grabber_area = SubResource("StyleBoxTexture_fqv8r")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxTexture_fqv8r")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=83120812]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1527065285]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "音效"
+script = ExtResource("5_7vl37")
+StringKey = "SoundEffects"
+
+[node name="m_SoundEffectsHSlider" type="HSlider" parent="MarginContainer/VBoxContainer/HBoxContainer2" unique_id=7164400]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = SubResource("PlaceholderTexture2D_k1xhx")
+theme_override_icons/grabber_highlight = SubResource("PlaceholderTexture2D_5nos7")
+theme_override_styles/slider = SubResource("StyleBoxTexture_8upip")
+theme_override_styles/grabber_area = SubResource("StyleBoxTexture_drsw1")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxTexture_dpga7")
+value = 12.0
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1418577251]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=623208670]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "语言"
+script = ExtResource("5_7vl37")
+StringKey = "TrLanguage"
+
+[node name="m_LanagueOptionButton" type="OptionButton" parent="MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1714956609]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
